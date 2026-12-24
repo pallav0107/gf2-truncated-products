@@ -1,0 +1,2 @@
+# Byte-exact files: the .ots proofs and SHA256SUMS cover the exact bytes, so never convert line endings.
+* -text
