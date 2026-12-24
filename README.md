@@ -32,7 +32,8 @@ decide correctness.
 ## Timestamps
 
 `ots verify witnesses/<file>.json.ots` checks a proof against a Bitcoin node. Without a node, `ots info` prints the
-block height and that block's merkle root in the byte order block explorers use, so the two can be compared directly.
+block height and the merkle root the proof commits to, in the byte order block explorers use: compare it with that
+block's merkle root on any explorer.
 
 ## Context
 
