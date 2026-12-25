@@ -6,9 +6,13 @@ that, as far as we know, use fewer multiplications than any algorithm published 
 | n | previous best | listed in | new | Bitcoin block | sha256 of the .json |
 |---:|---:|---|---:|---:|---|
 | 13 | 43 | arXiv:2612.34217, Table I; karma012382 v1.3.3 (23 Dec) | **42** | 981434 | `295f0f0ba57afb0316a7a153cc30e1e88bcba8143603087ed844b3c36afd5890` |
+| 22 | 84 | arXiv:2612.34217, Table I; karma012382 v1.3.3 | **83** | 981499 | `37c62e0d7b371b38af7fc0ae877a25aa1bd05fd8a3cd2405b467ce1d6626eaa3` |
+| 25 | 99 | arXiv:2612.34217, Table I | **98** | 981503 | `e3e44cbf2f618ed00beab13409922d8b74fff34e9614cca56e29b7f61043fb6b` |
+| 28 | 114 | arXiv:2612.34217, Table I | **113** | 981503 | `e0b865cb1e750ac934c271dfd9a043b8b83e83af96fbd1f3033bd3082bc51c43` |
+| 29 | 119 | arXiv:2612.34217, Table I | **118** | 981503 | `e1be4df61ac05554a4b85ca2d3581bdaa4fad21aa97042f8e111b88406481a2a` |
 
 
-The algorithm for n = 13 builds on an idea in the witnesses published by karma012382, https://github.com/karma012382/finite-field-tensor-decompositions-v1 (v1.3.3, CC BY 4.0; doi:10.5281/zenodo.25573159). Our thanks.
+The algorithms for n = 13, 22, 25, 28, 29 build on an idea in the witnesses published by karma012382, https://github.com/karma012382/finite-field-tensor-decompositions-v1 (v1.3.3, CC BY 4.0; doi:10.5281/zenodo.25573159). Our thanks.
 
 ## Check them
 
