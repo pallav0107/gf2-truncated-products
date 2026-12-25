@@ -1,7 +1,9 @@
 # Truncated binary polynomial products: explicit algorithms
 
-Bilinear algorithms for the truncated product c = a·b mod xⁿ over F₂ (multiplication in F₂[x]/(xⁿ))
-that, as far as we know, use fewer multiplications than any algorithm published before them.
+Bilinear algorithms for the truncated product c = a·b mod xⁿ over F₂ (multiplication in F₂[x]/(xⁿ)).
+The table below lists those that, as far as we know, use fewer multiplications than any algorithm published
+before them. A second table, where present, lists explicit witnesses for values that were published without one:
+those match the published number of multiplications rather than improving on it.
 
 | n | previous best | listed in | new | Bitcoin block | sha256 of the .json |
 |---:|---:|---|---:|---:|---|
@@ -13,6 +15,16 @@ that, as far as we know, use fewer multiplications than any algorithm published 
 
 
 The algorithms for n = 13, 22, 25, 28, 29 build on an idea in the witnesses published by karma012382, https://github.com/karma012382/finite-field-tensor-decompositions-v1 (v1.3.3, CC BY 4.0; doi:10.5281/zenodo.25573159). Our thanks.
+
+### Witnesses for values already published
+
+These are **not** improvements. Each uses exactly the number of multiplications already published for
+that n; it is here because no explicit algorithm was published alongside that value, so until now it
+could not be checked against one.
+
+| n | published value | listed in | this witness | Bitcoin block | sha256 of the .json |
+|---:|---:|---|---:|---:|---|
+| 14 | 47 | arXiv:2612.34217, Table I | 47 | 981549 | `5accc95a09f506f391aa8c4b75f967fc538760a5e23995868c318b1d188af49c` |
 
 ## Check them
 
